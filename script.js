@@ -39,6 +39,6 @@ tombol.addEventListener("click", async function () {
         return;
     }
 
-    status.textContent = "Berhasil dikirim! ❤️";
+    status.textContent = "YEY,Pesanmu Berhasil Dikirim! ❤️";
     input.value = "";
 });
