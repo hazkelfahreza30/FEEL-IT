@@ -22,23 +22,5 @@
 
     <script type="module" src="script.js"></script>
 
-
-    <script>
-function createHeart() {
-  const heart = document.createElement("div");
-  heart.className = "heart";
-  heart.innerHTML = "♥";
-
-  heart.style.left = Math.random() * 100 + "vw";
-  heart.style.fontSize = (12 + Math.random() * 20) + "px";
-  heart.style.animationDuration = (3 + Math.random() * 5) + "s";
-
-  document.body.appendChild(heart);
-
-  setTimeout(() => heart.remove(), 8000);
-}
-
-setInterval(createHeart, 300);
-</script>
 </body>
 </html>
