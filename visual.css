@@ -1,0 +1,80 @@
+    
+body {
+    background-color: cornflowerblue;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.font {
+    font-family: Arial, sans-serif;
+}
+
+.kotak-luar {
+    width: 350px;
+    min-height: 350px;
+    background-color: white;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    border-radius: 30px;
+    padding: 20px;
+    margin: auto;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.kotak-dalam {
+    width: 90%;
+    height: 40px;
+    background-color: rgba(190, 187, 187, 0.4);
+    border-radius: 15px;
+
+    display: flex;
+    align-items: left;
+
+}
+
+.kotak-dalam input{
+ background-color: transparent;
+    font-size: 15px;
+    border: 2px solid transparent;
+    outline: none;
+    padding: 5px 60px;
+    transition: 0.3s;
+    border-radius: 15px;
+}
+
+h1{
+    color:black;
+}
+
+.merah{
+    color:red;
+}
+
+.kotak-dalam input:focus{
+    border:2px solid rgb(63, 62, 62);
+    
+}
+
+.tombol-kirim{
+    border:none;
+    border-radius:6px;
+    margin-top:40px;
+    width:80px;
+    height:30px;
+    font-size:18px;
+    background-color:rgb(124, 204, 236);
+    transition: 0.3s;
+    cursor:pointer;
+}
+
+.tombol-kirim:hover{
+    border: 2px solid rgb(79, 106, 119);
+}
