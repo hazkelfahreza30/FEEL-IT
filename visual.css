@@ -96,6 +96,23 @@ h1 {
     border: 2px solid rgb(0, 0, 0);
 }
 
+
+.tombol-kembali{
+    border: none;
+    border-radius: 6px;
+    margin-top: 40px;
+    width: 90px;
+    height: 30px;
+    font-size: 18px;
+    background-color: rgb(95, 93, 93);
+    color:white;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.tombol-kembali:hover{
+    border: 2px solid black;
+
 /* Tampilan HP */
 @media (max-width: 480px) {
     .kotak-luar {
