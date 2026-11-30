@@ -24,7 +24,7 @@ tombol.addEventListener("click", async function () {
     }
 
     tombol.disabled = true;
-    tombol.textContent = "MENGIRIM...";
+    tombol.textContent = "KIRIM..";
     status.textContent = "";
 
     try {
