@@ -1,7 +1,7 @@
+
 import { createClient } from
 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm';
 
-// GANTI DENGAN DATA PROJECT KAMU
 const SUPABASE_URL = "https://czhzochnnduavzojitcw.supabase.co";
 const SUPABASE_KEY = "sb_publishable_YpKTER_PkXCPmjtsBAkfyw_-nfKb4On";
 
@@ -24,21 +24,27 @@ tombol.addEventListener("click", async function () {
     }
 
     tombol.disabled = true;
-    status.textContent = "Mengirim...";
+    tombol.textContent = "MENGIRIM...";
+    status.textContent = "";
 
-    const { error } = await supabase
-        .from("perasaan")
-        .insert([
-            { isi_perasaan: pesan }
-        ]);
+    try {
+        const { error } = await supabase
+            .from("perasaan")
+            .insert([
+                { isi_perasaan: pesan }
+            ]);
 
-    tombol.disabled = false;
+        if (error) {
+            throw error;
+        }
 
-    if (error) {
+        // Pindah halaman setelah berhasil dikirim
+        window.location.href = "halaman2.html";
+
+    } catch (error) {
         status.textContent = "Gagal mengirim: " + error.message;
-        return;
-    }
 
-    status.textContent = "YEY,Pesanmu Berhasil Dikirim! ❤️";
-    input.value = "";
+        tombol.disabled = false;
+        tombol.textContent = "KIRIM";
+    }
 });
