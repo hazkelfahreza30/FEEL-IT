@@ -1,6 +1,11 @@
 
 body {
-    background-color: cornflowerblue;
+    background: radial-gradient(
+        circle at center,
+        #4e4d4d 0%,
+        #272626 50%,
+        #080808 100%
+    );
     margin: 0;
     padding: 15px;
     width: 100%;
@@ -22,8 +27,11 @@ body {
     min-height: 350px;
     box-sizing: border-box;
 
-    background-color: white;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    background-color: rgb(255, 251, 251);
+    box-shadow: 
+        0 0 15px rgba(0, 0, 0, 0.4),
+        0 0 30px rgba(0, 0, 0, 0.6),
+        0 0 50px rgba(0, 0, 0, 0.9);
     border-radius: 30px;
     padding: 20px;
     margin: auto;
@@ -37,7 +45,7 @@ body {
 .kotak-dalam {
     width: 90%;
     height: 40px;
-    background-color: rgba(190, 187, 187, 0.4);
+    background-color: rgba(134, 131, 131, 0.4);
     border-radius: 15px;
 
     display: flex;
@@ -64,7 +72,7 @@ h1 {
 }
 
 .merah {
-    color: red;
+    color: rgb(97, 4, 4);
 }
 
 .kotak-dalam input:focus {
