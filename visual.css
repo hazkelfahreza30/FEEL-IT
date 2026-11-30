@@ -112,6 +112,7 @@ h1 {
 
 .tombol-kembali:hover{
     border: 2px solid rgb(0, 0, 0);
+}
 
 /* Tampilan HP */
 @media (max-width: 480px) {
@@ -128,5 +129,8 @@ h1 {
 
     .tombol-kirim {
         margin-top: 25px;
+    }
+    .tombol-kembali {
+        margin-top:25px;
     }
 }
