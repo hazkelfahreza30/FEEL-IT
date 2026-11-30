@@ -39,7 +39,7 @@ tombol.addEventListener("click", async function () {
         }
 
         // Pindah halaman setelah berhasil dikirim
-        window.location.href = "halaman2.html";
+        window.location.href = "halamankedua.html";
 
     } catch (error) {
         status.textContent = "Gagal mengirim: " + error.message;
